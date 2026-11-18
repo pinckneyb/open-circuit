@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "zhvUhPiM-Y4v-rt8eo86u"
+uri = "file://generated-artifacts/open-circuit-complete.zip"
+type = "unspecified"
+title = "Open Circuit — Complete Project"
+description = "Editable source, ready-built website, all icons and assets, automated tests, and a comprehensive musical and technical guide to the four audio environments."
+logical_id = "6cf850a4-f9ae-4fc4-ac87-c571c8003ebf"
+content_hash = "sha256:85ac55cd67316b0c99f4ab1672ea079f0c3ccebd0e51d8e501daf78145183aff"
+size = 97860
+mtime_ms = 1794964836425
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:6807fb55-c323-4645-a61d-b9ef7a38b417/6cf850a4-f9ae-4fc4-ac87-c571c8003ebf/4c91e14e-fc70-487f-ac8a-387f7d638bec"
+storage_version_token = "1794964843230382"
+content_type = "application/octet-stream"
