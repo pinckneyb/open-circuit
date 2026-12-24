@@ -7,7 +7,7 @@ worklet, and interface text.
 Checks performed for this export:
 
 - `npm test`: all 17 tests passed under Node.js 24.
-- `npm run build`: production build succeeded using pinned Vite 7.3.6.
+- `npm run build`: production build succeeded using pinned Vite 7.3.8.
 - `git diff --check`: no whitespace errors in tracked changes.
 - ZIP CRC integrity and SHA-256 checksums were checked after packaging.
 - Extracted source/assets and built output were compared byte-for-byte with

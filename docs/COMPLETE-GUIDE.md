@@ -51,10 +51,10 @@ or the microphone, open the URL directly in Safari, Chrome, or Firefox.
 on port 5000; stop the development server before using the same port.
 `npm test` runs the included automated tests.
 
-`PORT` optionally changes the server port. `BASE_PATH` configures Vite's base
-path, but the HTML includes root-relative icon and manifest links: serving at the
-domain root is the simplest complete deployment. Review these links before
-deploying beneath a subdirectory.
+`PORT` optionally changes the server port. To serve from a subdirectory, set
+`BASE_PATH` when building, for example `BASE_PATH=/open-circuit/ npm run build`;
+Vite adjusts the script, style, icon and manifest addresses to match. The
+supplied `dist/` is built for a domain root.
 
 ### Fonts, appearance, and offline limits
 
